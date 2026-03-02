@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DermaGlow</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<header id="navbar">
+  <div class="container nav-wrapper">
+
+    <h2 class="logo">DermaGlow</h2>
+
+    <nav id="nav-menu">
+      <a href="#">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#science">Science</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-icons">
+      <i class="fa-solid fa-magnifying-glass"></i>
+
+      <div class="cart-icon" onclick="window.location.href='cart.html'">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cart-count">0</span>
+      </div>
+
+      <div class="hamburger" id="hamburger">
+        <i class="fa fa-bars"></i>
+      </div>
+    </div>
+
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+
+    <div class="hero-text">
+      <h1>Advanced Skincare,<br> Backed by Science</h1>
+      <p>Clinically tested serums for visible results.</p>
+      <div class="hero-buttons">
+        <button class="primary-btn">Shop Now</button>
+        <button class="secondary-btn">Learn More</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="circle-bg"></div>
+      <img src="https://via.placeholder.com/380x520" alt="">
+    </div>
+
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="shop" class="products">
+  <div class="container">
+    <h2 class="section-title">Best Sellers</h2>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <span class="badge">Best Seller</span>
+        <img src="https://via.placeholder.com/250x300">
+        <h4>Vitamin C Glow Serum</h4>
+        <p>Brightens & evens skin tone</p>
+        <div class="price">$39</div>
+        <button class="add-btn" data-id="1" data-name="Vitamin C Glow Serum" data-price="39">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">Best Seller</span>
+        <img src="https://via.placeholder.com/250x300">
+        <h4>Hyaluronic Boost Serum</h4>
+        <p>Deep hydration formula</p>
+        <div class="price">$45</div>
+        <button class="add-btn" data-id="2" data-name="Hyaluronic Boost Serum" data-price="45">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">Best Seller</span>
+        <img src="https://via.placeholder.com/250x300">
+        <h4>Retinol Repair Serum</h4>
+        <p>Reduces fine lines</p>
+        <div class="price">$49</div>
+        <button class="add-btn" data-id="3" data-name="Retinol Repair Serum" data-price="49">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <span class="badge">Best Seller</span>
+        <img src="https://via.placeholder.com/250x300">
+        <h4>Niacinamide Clear Serum</h4>
+        <p>Minimizes pores & oil</p>
+        <div class="price">$42</div>
+        <button class="add-btn" data-id="4" data-name="Niacinamide Clear Serum" data-price="42">Add to Cart</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
